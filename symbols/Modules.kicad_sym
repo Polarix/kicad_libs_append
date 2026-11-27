@@ -14018,7 +14018,7 @@
 			(pin bidirectional line
 				(at 40.64 38.1 180)
 				(length 2.54)
-				(name "GPIO24"
+				(name "GPIO24(USB-DM)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -14036,7 +14036,7 @@
 			(pin bidirectional line
 				(at 40.64 35.56 180)
 				(length 2.54)
-				(name "GPIO25"
+				(name "GPIO25(USB-DP)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -15705,7 +15705,7 @@
 			(pin bidirectional line
 				(at 40.64 38.1 180)
 				(length 2.54)
-				(name "GPIO24"
+				(name "GPIO24(USB-DM)"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -15723,7 +15723,7 @@
 			(pin bidirectional line
 				(at 40.64 35.56 180)
 				(length 2.54)
-				(name "GPIO25"
+				(name "GPIO25(USB-DP)"
 					(effects
 						(font
 							(size 1.27 1.27)
