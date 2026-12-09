@@ -1,6 +1,6 @@
 (datafile
   (version 2)
-    (date "2026-10-11T19:16:15")
+    (date "2026-12-09T15:30:45")
       (tool "pcb_calculator 10.0.7")
         (regulators
           (regulator "MP4420"
@@ -55,6 +55,18 @@
             (reg_vref_min 1.23)
             (reg_vref_typ 1.23)
             (reg_vref_max 1.23)
+            (reg_type normal)
+          )
+          (regulator "TPS62A01"
+            (reg_vref_min 0.591)
+            (reg_vref_typ 0.6)
+            (reg_vref_max 0.609)
+            (reg_type normal)
+          )
+          (regulator "TPS62A02"
+            (reg_vref_min 0.591)
+            (reg_vref_typ 0.6)
+            (reg_vref_max 0.609)
             (reg_type normal)
           )
         )
