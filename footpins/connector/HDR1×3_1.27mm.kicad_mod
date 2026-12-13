@@ -9,8 +9,8 @@
 		(uuid "7e2094eb-83db-4043-b0da-f9507b7d2cd6")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.8 0.8)
+				(thickness 0.12)
 			)
 			(justify left)
 		)
@@ -21,8 +21,8 @@
 		(uuid "6c433683-c16b-4daa-bdf6-327e1978d549")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.8 0.8)
+				(thickness 0.12)
 			)
 			(justify left)
 		)
@@ -114,16 +114,45 @@
 		(layer "F.SilkS")
 		(uuid "2a5cce4c-35b8-423a-b508-e84564644aa5")
 	)
-	(fp_rect
-		(start -0.508 -1.016)
-		(end 3.048 1.016)
+	(fp_line
+		(start -0.5588 -1.0668)
+		(end 3.0988 -1.0668)
 		(stroke
 			(width 0.05)
-			(type default)
+			(type solid)
 		)
-		(fill none)
 		(layer "F.CrtYd")
-		(uuid "5fc7aa9a-e659-45a2-9735-455581a76681")
+		(uuid "012c2826-2f60-47e2-8b32-23f21724e823")
+	)
+	(fp_line
+		(start -0.5588 1.0668)
+		(end -0.5588 -1.0668)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "936f8479-436f-4ad7-abc7-05b9ad575ce9")
+	)
+	(fp_line
+		(start 3.0988 -1.0668)
+		(end 3.0988 1.0668)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "06646f53-a51b-46b6-b0a2-64c562b7305c")
+	)
+	(fp_line
+		(start 3.0988 1.0668)
+		(end -0.5588 1.0668)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cdcecb7d-97f6-4638-a7d5-1cc11daa6859")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)
