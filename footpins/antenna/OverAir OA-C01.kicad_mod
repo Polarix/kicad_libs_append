@@ -5,11 +5,24 @@
 	(layer "F.Cu")
 	(descr "CrossAir CA-C01 5G\\5.8G贴片陶瓷天线")
 	(tags "Ceramic antenna")
+	(property "Reference" "REF**"
+		(at -2.1 -1.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "780dbd21-562a-4d01-9f92-25faf106ef2c")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left)
+		)
+	)
 	(property "Value" "Ceramic antenna"
 		(at -2.1 -2.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "7044cb02-3a41-42cc-b2e8-2d3ba297f199")
+		(uuid "6cf3bf58-277c-427d-954b-a37e7b9d2700")
 		(effects
 			(font
 				(size 0.75 0.75)
@@ -23,7 +36,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4e933058-2444-4de5-9920-1a47bd530c39")
+		(uuid "5058ebd0-acd8-4092-a7a0-de813e53f50a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -35,7 +48,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e1d49a03-0a7b-47e8-a81b-f34fb25de519")
+		(uuid "848581f2-d8c3-4b88-b84b-43ad3e7da5bf")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -47,25 +60,12 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2804ecd7-2cfb-430c-a339-d64f5463dc4d")
+		(uuid "e012e3b6-0fdb-4c4a-b96b-245ad630944b")
 		(effects
 			(font
 				(size 1 1)
 				(thickness 0.15)
 			)
-		)
-	)
-	(property "Reference" "REF**"
-		(at -2.1 -1.5 0)
-		(unlocked yes)
-		(layer "F.SilkS")
-		(uuid "f6dfa083-1b87-4150-9a95-6b6914259d4a")
-		(effects
-			(font
-				(size 0.75 0.75)
-				(thickness 0.1)
-			)
-			(justify left)
 		)
 	)
 	(attr smd)
@@ -78,7 +78,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "39cd7945-ff7d-4501-9026-52ab77e9f145")
+		(uuid "80896a99-9e45-4328-9762-9c25e468331c")
 	)
 	(fp_line
 		(start -1.6 0.95)
@@ -88,7 +88,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "ba566b27-c258-4230-9bab-aba66aa36e5d")
+		(uuid "53457155-4397-42b0-9a0c-c575466f1ee1")
 	)
 	(fp_rect
 		(start -2 -0.95)
@@ -99,7 +99,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "ffe334a8-29a4-4cfe-a74d-79e810ec765f")
+		(uuid "314fce81-6b21-4084-b9f1-f43ca772b302")
 	)
 	(fp_rect
 		(start -1.1 -0.85)
@@ -110,7 +110,7 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "d98dd100-51bb-4781-9e1e-9f321dbb5d33")
+		(uuid "2e7b899b-9418-41ac-b46d-e53ddde3c4e3")
 	)
 	(pad "1" smd roundrect
 		(at -1.6 0 180)
@@ -118,7 +118,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.2)
 		(thermal_bridge_angle 45)
-		(uuid "1dc6d670-bb61-477e-830d-b003cf0b4e6a")
+		(uuid "10c7a992-22fd-436f-8c3a-219ff6d0d072")
 	)
 	(pad "2" smd roundrect
 		(at 1.6 0)
@@ -126,7 +126,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.2)
 		(thermal_bridge_angle 45)
-		(uuid "b1e09044-d6f3-4140-94f6-4086f40f94fc")
+		(uuid "7b188557-9392-464b-9577-407ef5c8bc1b")
 	)
 	(embedded_fonts no)
 )
