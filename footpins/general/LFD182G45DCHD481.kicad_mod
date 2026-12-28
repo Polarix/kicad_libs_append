@@ -1,0 +1,197 @@
+(footprint "LFD182G45DCHD481"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Murata LFD182G45DCHD481 1608 (0603) WLAN diplexer, 6 lands. No lands for NC terminals 4/8 per Murata drawing. Land geometry from Murata LFD182G45DCHD277 approval sheet (same 1.6x0.8 mm, 8-terminal arrangement); pin 1 is top-right.")
+	(tags "RF diplexer filter 1608 0603 Murata LFD182G45DCHD481 LFD182G45DCHD277")
+	(property "Reference" "REF**"
+		(at 0 -1.5 0)
+		(layer "F.SilkS")
+		(uuid "a8c95766-a54a-4154-817f-ceaa4f449141")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "LFD182G45DCHD481"
+		(at 0 1.6 0)
+		(layer "F.Fab")
+		(uuid "d183d342-214c-481d-8bc6-0d242bd67bb0")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.unikeyic.com/media/datasheet/f1/c5/0dbc/f1/255f47ce1050ca433b7f61056ade9868.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cff4ae22-d9f3-430d-8330-128af3e9b2a1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7b45a54c-44fe-4a35-85d5-763b8ed8a16a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0.68 -0.82)
+		(end 0.82 -0.82)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d289ea22-e03c-441b-b757-de9480095dcf")
+	)
+	(fp_line
+		(start 0.82 -0.82)
+		(end 0.82 -0.68)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2249cb0b-fec7-4a87-8676-f44415813b64")
+	)
+	(fp_line
+		(start -0.875 -0.95)
+		(end 0.875 -0.95)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "e2eb9561-104d-4fc1-b10c-ffe4da2bb663")
+	)
+	(fp_line
+		(start -0.875 0.95)
+		(end -0.875 -0.95)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "641b8f5b-d006-4862-88f7-ec359b49eab3")
+	)
+	(fp_line
+		(start 0.875 -0.95)
+		(end 0.875 0.95)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "fc3d2d81-8a3b-403e-adc5-d9db19cbdc6b")
+	)
+	(fp_line
+		(start 0.875 0.95)
+		(end -0.875 0.95)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "05ccb28a-7b55-4e8e-a0f0-2a1d26149ad8")
+	)
+	(fp_line
+		(start -0.8 -0.4)
+		(end 0.8 -0.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "697f5517-7e3a-43c8-918b-a673c7cf00f5")
+	)
+	(fp_line
+		(start -0.8 0.4)
+		(end -0.8 -0.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "a0003f10-8b3b-4554-a0ba-a4bf98ef1154")
+	)
+	(fp_line
+		(start 0.8 -0.4)
+		(end 0.8 0.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "4c09fd02-6626-4cc8-a340-7f07b0455c01")
+	)
+	(fp_line
+		(start 0.8 0.4)
+		(end -0.8 0.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "3f439b07-3496-4eee-bd78-a35936d1e333")
+	)
+	(pad "1" smd rect
+		(at 0.5 -0.45)
+		(size 0.25 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "1b4b2c70-5da9-46fa-8f92-e2c442acfd88")
+	)
+	(pad "2" smd rect
+		(at 0 -0.45)
+		(size 0.25 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "cbc4f9b6-180a-46cf-b3fa-6e6105071ae4")
+	)
+	(pad "3" smd rect
+		(at -0.5 -0.45)
+		(size 0.25 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "090b3e4a-2bba-4fbe-9d29-ade9ad490262")
+	)
+	(pad "5" smd rect
+		(at -0.5 0.45)
+		(size 0.25 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "cf249b46-a2b9-4cbc-b849-08ae99a0d36c")
+	)
+	(pad "6" smd rect
+		(at 0 0.45)
+		(size 0.25 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "937cbc42-3bd3-4157-891e-97584a90633c")
+	)
+	(pad "7" smd rect
+		(at 0.5 0.45)
+		(size 0.25 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "ca191ca9-018c-4cc7-bda2-3b0e97426001")
+	)
+	(embedded_fonts no)
+)
