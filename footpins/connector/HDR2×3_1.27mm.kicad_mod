@@ -9,20 +9,20 @@
 		(uuid "000cd52f-a222-4827-8feb-8635f04223a7")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.8 0.8)
+				(thickness 0.12)
 			)
 			(justify left)
 		)
 	)
-	(property "Value" "HDR1×3"
+	(property "Value" "HDR2×3"
 		(at 3.683 -2.54 0)
 		(layer "F.Fab")
 		(uuid "09afb7af-7382-4f73-951d-bce019eb4406")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.8 0.8)
+				(thickness 0.12)
 			)
 			(justify left)
 		)
@@ -100,6 +100,46 @@
 		)
 		(layer "F.SilkS")
 		(uuid "60bd1e0e-fcfb-40f6-9388-95f13c362276")
+	)
+	(fp_line
+		(start -0.5588 -1.7018)
+		(end 3.0988 -1.7018)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "710ae143-0eb3-4878-9b11-98a085494077")
+	)
+	(fp_line
+		(start -0.5588 1.7018)
+		(end -0.5588 -1.7018)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "807ccb6e-b9f3-400a-ab40-b15c73287a77")
+	)
+	(fp_line
+		(start 3.0988 -1.7018)
+		(end 3.0988 1.7018)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6ee8007a-a619-4044-bb51-9f37dcebb6d1")
+	)
+	(fp_line
+		(start 3.0988 1.7018)
+		(end -0.5588 1.7018)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "abc44deb-493f-4830-89bb-4045b2fa81d8")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0.635)
