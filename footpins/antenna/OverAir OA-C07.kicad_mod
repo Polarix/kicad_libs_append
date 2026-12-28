@@ -1,0 +1,132 @@
+(footprint "OverAir OA-C07"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "CrossAir CA-C07 2.4G贴片陶瓷天线")
+	(tags "Ceramic antenna")
+	(property "Reference" "REF**"
+		(at -2.1 -1.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e0fea97a-42a1-41ea-a118-42b4537eac3f")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left)
+		)
+	)
+	(property "Value" "Ceramic antenna"
+		(at -2.1 -2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8e070f0c-1511-4e58-932d-3ee078bccc93")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.1)
+			)
+			(justify left)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c2dabd13-fef2-4ccc-add7-0281e5d9cb1f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "291d9c7f-29a0-4673-a63d-a85939d574ee")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Field4" "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bf93c777-acea-409e-8359-f55974377359")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.75 -0.95)
+		(end 1.75 -0.95)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cdd20632-3e5d-4664-b686-98b59965fbcc")
+	)
+	(fp_line
+		(start -1.75 0.95)
+		(end 1.75 0.95)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "59f91aea-ae95-4c96-84f2-3267e59bc6cf")
+	)
+	(fp_rect
+		(start -2 -0.95)
+		(end 2 0.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0cd98a72-f872-403e-98d9-70f098958ab4")
+	)
+	(fp_rect
+		(start -1.1 -0.85)
+		(end 1.1 0.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b4926df7-f4db-4c48-92ba-846da2f75a08")
+	)
+	(pad "1" smd roundrect
+		(at -1.6 0 180)
+		(size 0.6 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(thermal_bridge_angle 45)
+		(uuid "1ea649c0-a244-4eec-8b44-46f51efc7cd1")
+	)
+	(pad "2" smd roundrect
+		(at 1.6 0)
+		(size 0.6 1.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(thermal_bridge_angle 45)
+		(uuid "770ac669-a53b-4203-a142-315b23eb029e")
+	)
+	(embedded_fonts no)
+)
