@@ -58151,7 +58151,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Append_General:QFN-20-1EP_3x3mm_P0.4mm_EP1.8x1.8mm"
+		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm"
 			(at 0 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58195,7 +58195,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "QFN-20-1EP*3x3mm*P0.4mm*EP1.8x1.8mm*"
+		(property "ki_fp_filters" "QFN-20-1EP*3x3mm*P0.4mm*EP1.65x1.65mm*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58592,7 +58592,7 @@
 						)
 					)
 				)
-				(number "0"
+				(number "21"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -58634,7 +58634,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Append_General:DFN-10-1EP_3x3mm_P0.5mm_EP2.5x1.7mm"
+		(property "Footprint" "Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.7x2.5mm"
 			(at 0 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58678,7 +58678,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "DFN-10-1EP*3x3mm*P0.5mm*EP2.5x1.7mm*"
+		(property "ki_fp_filters" "DFN-10-1EP*3x3mm*P0.5mm*EP1.7x2.5mm*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58893,7 +58893,7 @@
 						)
 					)
 				)
-				(number "0"
+				(number "11"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -59327,7 +59327,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Append_General:QFN-20-1EP_3x3mm_P0.4mm_EP1.8x1.8mm"
+		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm"
 			(at 0 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59371,7 +59371,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "QFN-20-1EP*3x3mm*P0.4mm*EP1.8x1.8mm*"
+		(property "ki_fp_filters" "QFN-20-1EP*3x3mm*P0.4mm*EP1.65x1.65mm*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59768,7 +59768,7 @@
 						)
 					)
 				)
-				(number "0"
+				(number "21"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -59810,7 +59810,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Append_General:DFN-10-1EP_3x3mm_P0.5mm_EP2.5x1.7mm"
+		(property "Footprint" "Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.7x2.5mm"
 			(at 0 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59854,7 +59854,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "DFN-10-1EP*3x3mm*P0.5mm*EP2.5x1.7mm*"
+		(property "ki_fp_filters" "DFN-10-1EP*3x3mm*P0.5mm*EP1.7x2.5mm*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60069,7 +60069,7 @@
 						)
 					)
 				)
-				(number "0"
+				(number "11"
 					(effects
 						(font
 							(size 1.27 1.27)
